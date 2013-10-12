@@ -1,4 +1,4 @@
-**Ooni** • [[Threat-Model]] • [[Roles]] • [[Use-Cases]] • [[Threats]] • [[Impacts]] • **Disclosure**
+**OONI** • [[Threat-Model]] • [[Roles]] • [[Use-Cases]] • [[Threats]] • [[Impacts]] • **Disclosure**
 - - -
 
 **Contents**
@@ -13,17 +13,17 @@
 # How to Disclose Security Issues
 
 First, evaluate the risk of the issue, then decide how to communicate
-it to the Ooni developers, then track progress on the issue to ensure
+it to the OONI developers, then track progress on the issue to ensure
 it is properly handled.
 
 ## Evaluate the Risk
 
-If you have discovered an issue with Ooni or the MLab deployment of Ooni,
+If you have discovered an issue with ooniprobe or the MLab deployment of oonib,
 please take a few moments to step through this mental process:
 
 1. Are you certain the issue only affects unreleased development versions of the software?
 1. Do you understand all of the [[Roles]] which are impacted by this issue?
-1. Do you know who all of the actual users of the software are, including all [Probe Operators](Roles#probe-operator)?
+1. Do you know who all of the actual users of the software are, including all [ooniprobe Operators](Roles#ooniprobe-operator)?
 1. Do you understand all of the affected people's risk tolerances?
 
 If the answer to any of these is not "Yes, without doubt", then please
@@ -80,7 +80,7 @@ session](#authenticating-an-otr-session) below for advice.
 *Risk:* Anyone with the capability to alter the wiki contents may
 attempt to confuse you by altering the OTR fingerprints there.
 This includes employees and contractors at Github, at various third
-party websites which Github relies on, members of Ooni, members
+party websites which Github relies on, members of OONI, members
 of [Least Authority](https://leastauthority.com/), members of
 [M-Lab](http://www.measurementlab.net/), and potentially more.
 See [Authenticating an OTR session](#authenticating-an-otr-session)
