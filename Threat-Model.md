@@ -1,4 +1,4 @@
-**Ooni** • **Threat-Model** • [[Roles]] • [[Use-Cases]] • [[Threats]] • [[Impacts]] • [[Disclosure]]
+**OONI** • **Threat-Model** • [[Roles]] • [[Use-Cases]] • [[Threats]] • [[Impacts]] • [[Disclosure]]
 - - -
 
 **Contents**
@@ -24,15 +24,15 @@ This page is an overview defining the goals and process.  See also:
 
 The three primary goals of this threat model are:
 
-1. *Role and Use Case Definition* - To define which assumptions different users of Ooni can justifiably rely upon, depending on their particular roles, use cases, and risk tolerances;
-2. *Scope Definition* - For the Ooni developers and operators to decide which of these reliance relationships are technical goals for Ooni through its development; and
+1. *Role and Use Case Definition* - To define which assumptions different users of OONI can justifiably rely upon, depending on their particular roles, use cases, and risk tolerances;
+2. *Scope Definition* - For the OONI developers and operators to decide which of these reliance relationships are technical goals for OONI through its development; and
 3. *Security Evaluation* - To reason about security issues such as evaluating a potential vulnerability, either post-hoc or in an anticipatory manner.
 
 ### Scope
 
 Given the goals above, we should emphasize a few things about the scope of this document:
 
-It will necessarily include use cases, roles, or relied upon security properties which *are not* current goals for Ooni.  We want to ensure we *first* have a clear description, and *then* decide whether or not to adopt a goal for the next Ooni release.  Conflating definition and acceptance is a common source of confusion.
+It will necessarily include use cases, roles, or relied upon security properties which *are not* current goals for OONI.  We want to ensure we *first* have a clear description, and *then* decide whether or not to adopt a goal for the next OONI release.  Conflating definition and acceptance is a common source of confusion.
 
 Also, this document will not contain vulnerability details.  Instead, vulnerability descriptions should refer to this document and should either be [confidentially disclosed](Disclosure) to the developers or entered into issue tracking when the risk is low.
 
