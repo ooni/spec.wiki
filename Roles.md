@@ -6,27 +6,27 @@
    + [What is a role?](Roles#what-is-a-role?)
    + [Role Definitions](Roles#role-definitions)
      * [Analyst](Roles#analyst)
-     * [Backend operator](Roles#backend-operator)
+     * [oonib operator](Roles#oonib-operator)
      * [Bystanders](Roles#bystanders)
      * [Core Developer](Roles#core-developer)
      * [Net-Test Developer](Roles#net-test-developer)
      * [Directory Service Operator](Roles#directory-service-operator)
-     * [Probe Operator](Roles#probe-operator)
+     * [ooniprobe Operator](Roles#ooniprobe-operator)
      * [Publisher](Roles#publisher)
      * [Reader](Roles#reader)
 
 
 # Roles
 
-This page defines general roles associated with Ooni's development and operation.  The [[Use-Cases]], [[Threat-Model]], [[Threats]], [issue tickets](https://github.com/TheTorProject/ooni-probe/issues?page=1&state=open), and other documentation can refer to these roles for clarity and specificity.
+This page defines general roles associated with OONI's development and operation.  The [[Use-Cases]], [[Threat-Model]], [[Threats]], [issue tickets](https://github.com/TheTorProject/ooni-probe/issues?page=1&state=open), and other documentation can refer to these roles for clarity and specificity.
 
 Whenever any feature, bug, security vulnerability, or conversation refers to a role that's not on this page, please add it.
 
 ## What is a role?
 
-A **role** represents a distinct set of behaviors and interests with respect to Ooni's operation.
+A **role** represents a distinct set of behaviors and interests with respect to OONI's operation.
 
-Roles are abstract, and do not refer to individuals or organizations.  A particular individual or organization may have overlapping roles in their interaction with Ooni.  The division is not perfect: there may be individuals or organizations which only exhibit a subset of the behaviors or interests defined here.
+Roles are abstract, and do not refer to individuals or organizations.  A particular individual or organization may have overlapping roles in their interaction with OONI.  The division is not perfect: there may be individuals or organizations which only exhibit a subset of the behaviors or interests defined here.
 
 ## Role Definitions
 
@@ -36,7 +36,7 @@ The potential security risk for each role is represented as a column in the [Imp
 
 ### Analyst
 
-**Behavior:** An Analyst examines Ooni data and publishes their analysis.
+**Behavior:** An Analyst examines OONI data and publishes their analysis.
 
 **Responsiblity:** To publish accurate analyses.
 
@@ -45,26 +45,26 @@ The potential security risk for each role is represented as a column in the [Imp
  - The [Publisher](Roles#publisher) to provide accurate, complete data.
  - The [Net-Test Developer](Roles#net-test-developer) to provide accurate descriptions of test specifications.
  - The [Publisher](Roles#publisher) and [Net-Test Developer](Roles#net-test-developer) to provide report data that:
-   + protects the privacy of [Probe Operator](Roles#probe-operator) and [Bystander](Roles#bystander), including both personal information as well as private network infrastructure data.
+   + protects the privacy of [ooniprobe Operator](Roles#ooniprobe-operator) and [Bystander](Roles#bystander), including both personal information as well as private network infrastructure data.
    + is free from injection attack vectors (such as [XSS](https://en.wikipedia.org/wiki/Cross-site_scripting) vectors).
    + is free from illegal data such as child pornography.
 
-### Backend operator
+### oonib operator
 
-**Behavior:** A Backend Operator runs `oonib` and maintains the required infrastructure to support that.
+**Behavior:** A oonib Operator runs `oonib` and maintains the required infrastructure to support that.
 
-**Responsibilities:** To ensure `oonib` provides test helpers and collects reports from `ooni-probe`
+**Responsibilities:** To ensure `oonib` provides test helpers and collects reports from `ooniprobe`
 
-**Reliances:** The Backend Operator relies on:
- - The [Probe Operator](Roles#probe-operator) to deliver accurate report data.
+**Reliances:** The oonib Operator relies on:
+ - The [ooniprobe Operator](Roles#ooniprobe-operator) to deliver accurate report data.
  - The [Publisher](Roles#publisher) to aggregate and report data and make it public.
- - The [Directory Service Operator](Roles#directory-service-operator) to ensure their `oonib` instance connection details are distributed to `ooni-probe` instances.
+ - The [Directory Service Operator](Roles#directory-service-operator) to ensure their `oonib` instance connection details are distributed to `ooniprobe` instances.
 
 ### Bystanders
 
 **Behavior:** A Bystander is anyone who could be harmed or impacted by Ooni's operation.
 
-This is distinct from all other roles.  For example, a vulnerability in `oonib` could allow an attacker to compromise a Backend Operator, but in that case the Backend Operator is not considered a Bystander.
+This is distinct from all other roles.  For example, a vulnerability in `oonib` could allow an attacker to compromise a oonib Operator, but in that case the oonib Operator is not considered a Bystander.
 
 **Responsibilities:** None.
 
@@ -72,11 +72,11 @@ This is distinct from all other roles.  For example, a vulnerability in `oonib` 
 
 ### Core Developer
 
-**Behavior:** A Core Developer develops the `ooni-probe` and `oonib` core software.
+**Behavior:** A Core Developer develops the `ooniprobe` and `oonib` core software.
 
 **Responsibilities:**
- - Precisely document Ooni's design so that other roles understand its operation and risks.
- - Implement `ooni-probe` and `oonib` according to the documentation.
+ - Precisely document OONI's design so that other roles understand its operation and risks.
+ - Implement `ooniprobe` and `oonib` according to the documentation.
  - Notice discrepencies between documentation and implementation.
  - Evaluate the impact of newly discovered security risks.
 
@@ -99,27 +99,27 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 ### Directory Service Operator
 
-**Behavior:** The Directory Service Operator maintains and operates the some service that links the OONI client to a server hosting OONIB.
+**Behavior:** The Directory Service Operator maintains and operates the some service that links the OONI client to a server hosting oonib.
 
 *Note:* For the M-Lab use case, this would be the operator of `mlab-ns`, which should not to be confused with `DNS`.
 
 **Responsibilities:** Ensure `mlab-ns` correctly distributes connection details for `oonib` instances.
 
 **Reliances:** The Directory Service Operator relies on:
- - The [Backend Operator](Roles#backend-operator) to configure `oonib` to correctly register connection details.
+ - The [oonib Operator](Roles#oonib-operator) to configure `oonib` to correctly register connection details.
  - The [Core Developer](Roles#core-developer) to document operational risks to `mlab-ns` and to reduce the designed impact when possible.
 
-### Probe Operator
+### ooniprobe Operator
 
-**Behavior:** A Probe Operator runs `ooni-probe` and typically examines test results, as well as publishing them to a collector.
+**Behavior:** A ooniprobe Operator runs `ooniprobe` and typically examines test results, as well as publishing them to a collector.
 
 **Responsibilities:**
- - Have a general understanding of the potential operational impact of `ooni-probe` and the net-tests involved in the selected test deck.
- - Execute `ooni-probe` in relevant network locations to generate report data.
+ - Have a general understanding of the potential operational impact of `ooniprobe` and the net-tests involved in the selected test deck.
+ - Execute `ooniprobe` in relevant network locations to generate report data.
 
 **Reliances:** The Probe Operator relies on:
  - The [Directory Service Operator](Roles#directory-service-operator) to configure `mlab-ns` to return appropriate `oonib` connection details.
- - The [Backend Operator](Roles#backend-operator) to configure `oonib` to return appropriate test decks.  (*Note:* This assumes a use case of non-probe-operator-specified inputs.)
+ - The [oonib Operator](Roles#oonib-operator) to configure `oonib` to return appropriate test decks.  (*Note:* This assumes a use case of non-probe-operator-specified inputs.)
  - The [Core Developer](Roles#core-developer) to document operational risks, including forensic risk if that is a concern for a particular Probe Operator.
 
 ### Publisher
@@ -127,7 +127,7 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 **Behavior:** A Publisher stores and makes the collected Ooni data available to the public.
 
 **Responsibilities:**
- - The provide Ooni report data for [Analysts](Roles#analyst).
+ - The provide OONI report data for [Analysts](Roles#analyst).
  - To assume liability associated with publishing data.
  - To vet test specifications in order to evaluate the liability they imply.
  - To vet test decks in order to evaluate the liability particular inputs imply.
@@ -144,4 +144,4 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 **Reliances:** A Reader relies on:
  - The [Analyst](Roles#analyst) to provide accurate analyses.
- - The [Publisher](Roles#publisher) and/or [Probe Operator](Roles#core-developer) to select relevant test inputs, such that analyses are biased as little as possible.
+ - The [Publisher](Roles#publisher) and/or [ooniprobe Operator](Roles#ooniprobe-operator) to select relevant test inputs, such that analyses are biased as little as possible.
