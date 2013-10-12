@@ -64,13 +64,13 @@ This table shows concisely which [[Roles]] are affected by which [[Threats]].  I
 | <a id="impact-of-ooniprobe-compromise-via-collector"></a>[ooniprobe Compromise via Collector](Threats#wiki-ooniprobe-compromise-via-collector) |   | [☠](Threats#wiki-impact-innate) |   |   |   |   | ✓ |   |   |
 | <a id="impact-of-oonib-compromise-via-test-helper"></a>[oonib Compromise via Test Helper](Threats#wiki-oonib-compromise-via-test-helper) |   | ✓ |   |   |   |   |   |   |   |
 | <a id="impact-of-oonib-compromise-via-collector"></a>[oonib Compromise via Collector](Threats#wiki-oonib-compromise-via-collector) |   | ✓ |   |   |   |   |   |   |   |
-| <a id="impact-of-mlab-ns-compromise-via-client"></a>[`mlab-ns` Compromise via client](Threats#wiki-mlab-ns-compromise-via-client) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
+| <a id="impact-of-directory-service-compromise-via-client"></a>[Directory Service Compromise via client](Threats#wiki-directory-service-compromise-via-client) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
 | **Threat** | **Analyst** | **oonib Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **ooniprobe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-ooniprobe-dos"></a>[ooniprobe DOS](Threats#wiki-ooniprobe-dos) |   |   |   |   |   |   | ✓ |   |   |
 | <a id="impact-of-test-helper-dos"></a>[Test Helper DOS](Threats#wiki-test-helper-dos) |   | ✓ |   |   |   |   |   |   |   |
 | <a id="impact-of-collector-dos"></a>[Collector DOS](Threats#wiki-collector-dos) | ✓ | ✓ |   |   |   |   |   | ✓ |   |
 | <a id="impact-of-publisher-dos"></a>[Publisher DOS](Threats#wiki-publisher-dos) | ✓ |   |   |   |   |   |   | ✓ |   |
-| <a id="impact-of-mlab-ns-dos"></a>[`mlab-ns` DOS](Threats#wiki-mlab-ns-dos) | ✓ |   | ✓ [L](#wiki-impact-l)  |   | ✓ |   |   | ✓ |   |
+| <a id="impact-of-directory-service-dos"></a>[Directory Service DOS](Threats#wiki-directory-service-dos) | ✓ |   | ✓ [L](#wiki-impact-l)  |   | ✓ |   |   | ✓ |   |
 | **Threat** | **Analyst** | **oonib Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **ooniprobe Operator** | **Publisher** | **Reader** |
 | <a id="impact-of-ooniprobe-localhost-leveraged-attack"></a>[ooniprobe localhost Leveraged Attack](Threats#wiki-ooniprobe-localhost-leveraged-attack) |   |   |   | ✓ |   | ✓ | ✓ |   |   |
 | <a id="impact-of-ooniprobe-extra-host-leveraged-attack"></a>[ooniprobe Extra-Host Leveraged Attack](Threats#wiki-ooniprobe-extra-host-leveraged-attack) |   | ✓ [I](#wiki-impact-i) |   | ✓ |   | ✓ | ✓ |   |   |
@@ -78,8 +78,8 @@ This table shows concisely which [[Roles]] are affected by which [[Threats]].  I
 | <a id="impact-of-oonib-shared-hardware-leveraged-attack"></a>[oonib Shared Hardware Leveraged Attack](Threats#wiki-oonib-shared-hardware-leveraged-attack) |   | ✓ | ✓ [L](#wiki-impact-l) | ✓ |   |   |   |   |   |
 | <a id="impact-of-oonib-extra-host-leveraged-attack"></a>[oonib Extra-Host Leveraged Attack](Threats#wiki-oonib-extra-host-leveraged-attack) |   | ✓ | ✓ [I](#wiki-impact-i) [M](#wiki-impact-m) | ✓ |   |   |   |   |   |
 | **Threat** | **Analyst** | **oonib Operator** | **Bystander** | **Core Developer** | **Directory Service Operator** | **Net-Test Developer** | **ooniprobe Operator** | **Publisher** | **Reader** |
-| <a id="impact-of-mlab-ns-localhost-leveraged-attack"></a>[`mlab-ns` localhost Leveraged Attack](Threats#wiki-mlab-ns-localhost-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
-| <a id="impact-of-mlab-ns-extra-host-leveraged-attack"></a>[`mlab-ns` Extra-Host Leveraged Attack](Threats#wiki-mlab-ns-extra-host-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
+| <a id="impact-of-directory-service-localhost-leveraged-attack"></a>[Directory Service localhost Leveraged Attack](Threats#wiki-directory-service-localhost-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
+| <a id="impact-of-directory-service-extra-host-leveraged-attack"></a>[Directory Service Extra-Host Leveraged Attack](Threats#wiki-directory-service-extra-host-leveraged-attack) |   |   | ✓ [L](#wiki-impact-l) |   | ✓ |   |   |   |   |
 | <a id="impact-of-unintentional-dos"></a>[Unintentional DOS](Threats#wiki-unintentional-dos) |   | ✓ [H](#wiki-impact-h) | ✓ [M](#wiki-impact-m) [N](#wiki-impact-n) |   |   | ✓ [Q](#wiki-impact-q) | ✓ [F](#wiki-impact-f) |   |   |
 
 
