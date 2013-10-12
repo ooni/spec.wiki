@@ -103,11 +103,11 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 *Note:* For the M-Lab use case, this would be the operator of `mlab-ns`, which should not to be confused with `DNS`.
 
-**Responsibilities:** Ensure `mlab-ns` correctly distributes connection details for `oonib` instances.
+**Responsibilities:** Ensure Directory Service correctly distributes connection details for `oonib` instances.
 
 **Reliances:** The Directory Service Operator relies on:
  - The [oonib Operator](Roles#oonib-operator) to configure `oonib` to correctly register connection details.
- - The [Core Developer](Roles#core-developer) to document operational risks to `mlab-ns` and to reduce the designed impact when possible.
+ - The [Core Developer](Roles#core-developer) to document operational risks to the Directory Service and to reduce the designed impact when possible.
 
 ### ooniprobe Operator
 
@@ -117,10 +117,10 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
  - Have a general understanding of the potential operational impact of `ooniprobe` and the net-tests involved in the selected test deck.
  - Execute `ooniprobe` in relevant network locations to generate report data.
 
-**Reliances:** The Probe Operator relies on:
- - The [Directory Service Operator](Roles#directory-service-operator) to configure `mlab-ns` to return appropriate `oonib` connection details.
+**Reliances:** The ooniprobe Operator relies on:
+ - The [Directory Service Operator](Roles#directory-service-operator) to configure a Directory Service to return appropriate `oonib` connection details.
  - The [oonib Operator](Roles#oonib-operator) to configure `oonib` to return appropriate test decks.  (*Note:* This assumes a use case of non-probe-operator-specified inputs.)
- - The [Core Developer](Roles#core-developer) to document operational risks, including forensic risk if that is a concern for a particular Probe Operator.
+ - The [Core Developer](Roles#core-developer) to document operational risks, including forensic risk if that is a concern for a particular ooniprobe Operator.
 
 ### Publisher
 
