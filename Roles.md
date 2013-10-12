@@ -1,4 +1,4 @@
-**Ooni** • [[Threat-Model]] • **Roles** • [[Use-Cases]] • [[Threats]] • [[Impacts]] • [[Disclosure]]
+**OONI** • [[Threat-Model]] • **Roles** • [[Use-Cases]] • [[Threats]] • [[Impacts]] • [[Disclosure]]
 - - -
 
 **Contents**
@@ -62,7 +62,7 @@ The potential security risk for each role is represented as a column in the [Imp
 
 ### Bystanders
 
-**Behavior:** A Bystander is anyone who could be harmed or impacted by Ooni's operation.
+**Behavior:** A Bystander is anyone who could be harmed or impacted by ooniprobe's operation.
 
 This is distinct from all other roles.  For example, a vulnerability in `oonib` could allow an attacker to compromise a oonib Operator, but in that case the oonib Operator is not considered a Bystander.
 
@@ -124,7 +124,7 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 ### Publisher
 
-**Behavior:** A Publisher stores and makes the collected Ooni data available to the public.
+**Behavior:** A Publisher stores and makes the collected OONI data available to the public.
 
 **Responsibilities:**
  - The provide OONI report data for [Analysts](Roles#analyst).
@@ -138,7 +138,7 @@ This role is distinct from Core Developer because we anticipate Net-Test contrib
 
 ### Reader
 
-**Behavior:** A Reader accesses published Ooni data or an Analysis thereof.  An Analyst is therefore also a Reader.
+**Behavior:** A Reader accesses published OONI data or an Analysis thereof.  An Analyst is therefore also a Reader.
 
 **Responsibilities:** To read and learn from analyses.
 
