@@ -39,7 +39,7 @@ A field operator, who is a well trained [ooniprobe Operator](Roles#ooniprobe-ope
 
 *Note:* These responsibility prescriptions may not be accurate.  See [Ticket #146](https://github.com/TheTorProject/ooni-probe/issues/146).
 
-* The OONI team plays the role of [Core Developer](Roles#core-developer) and [Net-Test Developer](Roles#net-test-developer), so they are responsible for clearly documenting `oonib`, `ooniprobe`, and the integration interface with `mlab-ns`.
+* The OONI team plays the role of [Core Developer](Roles#core-developer) and [Net-Test Developer](Roles#net-test-developer), so they are responsible for clearly documenting `oonib`, `ooniprobe`, and the integration interface with the Directory Service`.
 * The MLab team plays the role of [Publisher](Roles#publisher), and is responsible for aggregating reports from `oonib` collectors and publishing that data.
 * *Both* teams play the role of [oonib Operator](Roles#oonib-operator), responsible for operational management of `oonib`.  The responsibilities are separated out as follows so that there is a single organization solely responsible for a given detail.  (This reduces confusion, especially in the case of emergencies.)
   * **MLab** - verifying official test inputs & test decks.
