@@ -1,4 +1,4 @@
-To set up a debian mirror for OONI packages, see:
+## Instructions for configuring a Debian repository
 https://wiki.debian.org/HowToSetupADebianRepository
 
 ## Adding or updating packages to deb.ooni.nu
