@@ -2,7 +2,7 @@
 
 If you are reporting a security critical bug, or think that you might be,
 please read our
-[Security Disclosure](https://github.com/TheTorProject/ooni-probe/wiki/Disclosure)
+[Security Disclosure](https://github.com/TheTorProject/ooni-spec/wiki/Disclosure)
 guide.
 
 ## Creating a bug report
@@ -71,8 +71,8 @@ of ooni-probe.
 Note that github will require you to create an account in order to create a
 ticket. If you would rather not create a github account, or you believe that
 the issue you are reporting is security sensitive, please see the [Security
-Disclosure](https://github.com/TheTorProject/ooni-probe/wiki/Disclosure) and
-[Communication](https://github.com/TheTorProject/ooni-probe/wiki/Communication)
+Disclosure](https://github.com/TheTorProject/ooni-spec/wiki/Disclosure) and
+[Communication](https://github.com/TheTorProject/ooni-spec/wiki/Communication)
 pages for more information and contact details.
 
 ## Submitting a patch
@@ -88,7 +88,7 @@ If you are not familiar with github, please see the following links.
 * [Creating a Pull Request](https://help.github.com/articles/creating-a-pull-request)
 
 If you do not want to use github, see our
-[Communication](https://github.com/TheTorProject/ooni-probe/wiki/Communication) page.
+[Communication](https://github.com/TheTorProject/ooni-spec/wiki/Communication) page.
 
 ### Style Guide
 
